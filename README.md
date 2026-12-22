@@ -1,4 +1,4 @@
-# THE LAST EXIT
+# DEAD AIR
 
 A two-player, turn-taking psychological horror story for desktop and mobile browsers. Built with vanilla HTML, CSS and JavaScript. No build step, backend, account, analytics or external game runtime is required.
 

@@ -30,7 +30,7 @@ button { font: inherit; }
 .screen { min-height: calc(100vh - 48px); }
 .hidden { display: none !important; }
 .start-screen { position: relative; min-height: 760px; height: 100vh; max-height: 1000px; display: flex; align-items: center; overflow: hidden; background: #0d1112; }
-.hero-image { position: absolute; inset: 0; background: linear-gradient(90deg, #0d1112 0%, #0d1112ed 38%, #0d111273 100%), linear-gradient(0deg, #0d1112 0%, transparent 55%), url('assets/road.webp') center 55% / cover; opacity: .55; }
+.hero-image { position: absolute; inset: 0; background: linear-gradient(90deg, #0d1112ed 0%, #0d1112b8 38%, #0d111252 100%), linear-gradient(0deg, #0d1112 0%, transparent 55%), url('assets/dead-air-station.png') center 55% / cover; opacity: .8; }
 .hero-shade { display: none; }
 .start-content { position: relative; z-index: 1; width: min(620px, 86vw); margin: 48px auto 0; }
 .eyebrow { margin: 0 0 24px; color: var(--accent); }
@@ -47,11 +47,11 @@ button { font: inherit; }
 .text-button:hover { color: var(--ink); }
 .microcopy { margin-top: 22px; font-size: 12px; }
 .hero-caption { position: absolute; right: max(24px, calc((100vw - 1120px) / 2)); bottom: 28px; }
-.game-screen { padding-top: 68px; }
-.game-visual { position: relative; height: 160px; background: linear-gradient(0deg, var(--bg), #0d111266), url('assets/motel.webp') center 55% / cover; opacity: .68; }
-.visual-vignette { position: absolute; inset: 0; background: linear-gradient(0deg, var(--bg), transparent 75%); }
+.game-screen { position: relative; min-height: calc(100vh - 48px); padding-top: 68px; isolation: isolate; }
+.game-visual { position: fixed; z-index: -1; inset: 68px 0 48px; height: auto; background: url('assets/dead-air-station.png') center 48% / cover no-repeat; opacity: 1; pointer-events: none; }
+.visual-vignette { position: absolute; inset: 0; background: linear-gradient(90deg, #0a0e10d9 0%, #0a0e10a8 45%, #0a0e1070 100%), linear-gradient(0deg, #0d1112 0%, #0d111299 24%, #0d111244 65%, #0d111288 100%); }
 .visual-label { position: absolute; right: max(24px, calc((100vw - 1120px) / 2)); bottom: 18px; }
-.game-layout { width: min(1040px, 88vw); margin: 0 auto; padding: 28px 0 72px; display: grid; grid-template-columns: 220px minmax(0, 680px); justify-content: space-between; gap: 56px; }
+.game-layout { position: relative; z-index: 1; width: min(1040px, 88vw); margin: 0 auto; padding: 28px 0 72px; display: grid; grid-template-columns: 220px minmax(0, 680px); justify-content: space-between; gap: 56px; }
 .sidebar { min-height: 480px; display: flex; flex-direction: column; }
 .chapter-kicker { margin-bottom: 8px; }
 .progress-number { color: var(--accent); font-size: 32px; font-weight: 600; }
@@ -93,7 +93,7 @@ button { font: inherit; }
 .story-footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 30px; padding-top: 13px; border-top: 1px solid var(--line); font-size: 11px; }
 .story-footer span:last-child { color: #b4c9ba; }
 .ending-screen { position: relative; min-height: calc(100vh - 48px); padding: 100px 20px 70px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.ending-backdrop { position: absolute; inset: 0; background: linear-gradient(90deg, #0d1112f2, #0d1112d9), url('assets/road.webp') center / cover; }
+.ending-backdrop { position: absolute; inset: 0; background: linear-gradient(90deg, #0d1112e8, #0d1112c2), url('assets/dead-air-station.png') center / cover; }
 .ending-content { position: relative; width: min(650px, 90vw); }
 .ending-class { margin: 24px 0 9px; color: var(--accent); }
 .ending-content h2 { margin: 0 0 20px; font-size: clamp(38px, 7vw, 62px); line-height: 1.08; letter-spacing: -.04em; }
@@ -113,13 +113,13 @@ button { font: inherit; }
   .save-status { font-size: 10px; }
   .icon-button { min-height: 38px; padding: 7px 9px; font-size: 12px; }
   .start-screen { min-height: 700px; height: 100svh; }
-  .hero-image { background-image: linear-gradient(90deg, #0d1112ed, #0d1112a6), linear-gradient(0deg, #0d1112, transparent 60%), url('assets/road.webp'); background-position: 58% center; }
+  .hero-image { background-image: linear-gradient(90deg, #0d1112ed, #0d1112a6), linear-gradient(0deg, #0d1112, transparent 60%), url('assets/dead-air-station.png'); background-position: 58% center; }
   .start-content { width: 84vw; margin-top: 36px; }
   .start-content h1 { font-size: clamp(58px, 16vw, 82px); }
   .intro-copy { font-size: 16px; }
   .hero-caption { right: 18px; bottom: 22px; font-size: 10px; }
   .game-screen { padding-top: 60px; }
-  .game-visual { height: 110px; }
+  .game-visual { position: fixed; inset: 60px 0 48px; height: auto; background-position: 58% center; }
   .visual-label { right: 18px; bottom: 12px; font-size: 10px; }
   .game-layout { width: min(680px, 88vw); padding: 18px 0 46px; display: flex; flex-direction: column; gap: 22px; }
   .sidebar { min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 14px; }

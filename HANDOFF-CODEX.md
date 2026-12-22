@@ -1,7 +1,7 @@
-# Codex handoff — THE LAST EXIT
+# Codex handoff — DEAD AIR
 
 ## Product brief
-Build and maintain a polished, short, two-player pass-the-device psychological horror game called **THE LAST EXIT**. It is an original story, not an adaptation of any existing television series. The experience is intended for two people sitting together and alternating decisions in Chrome.
+Build and maintain a polished, short, two-player pass-the-device psychological horror game called **DEAD AIR**. It is an original story, not an adaptation of any existing television series. The experience is intended for two people sitting together and alternating decisions in Chrome.
 
 ## Current implementation
 This repository is a complete static MVP using vanilla HTML/CSS/JS:
